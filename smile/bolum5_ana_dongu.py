@@ -2,16 +2,12 @@ import cv2 as cv
 import numpy as np
 import time
 
-from bolum1_haar_cascade import yuz_ve_gulumseme_bul
-from bolum2_filtreler import filtreler, filtre_uygula
-from bolum3_ekran_yazilari import YAZI, SARI, YESIL, MAVI, ortaya_yaz, yardim_ciz
-from bolum4_fotograf_kaydetme import fotograf_kaydet
-
-GERI_SAYIM_SURESI = 3
-GULUMSEME_KARE_SAYISI = 5
-BEKLEME_SURESI = 3
-FLAS_SURESI = 0.3
-MESAJ_SURESI = 2
+from smile.bolum1_haar_cascade import yuz_ve_gulumseme_bul
+from smile.bolum2_filtreler import filtreler, filtre_uygula
+from smile.bolum3_ekran_yazilari import YAZI, SARI, YESIL, MAVI, ortaya_yaz, yardim_ciz
+from smile.bolum4_fotograf_kaydetme import fotograf_kaydet
+from smile.bolum0_ayarlar import (GERI_SAYIM_SURESI, GULUMSEME_KARE_SAYISI, BEKLEME_SURESI,
+                            FLAS_SURESI, MESAJ_SURESI)
 
 
 def main():

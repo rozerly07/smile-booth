@@ -2,7 +2,7 @@ import cv2 as cv
 import os
 from datetime import datetime
 
-from bolum2_filtreler import filtre_uygula
+from smile.bolum2_filtreler import filtre_uygula
 
 klasor = os.path.dirname(os.path.abspath(__file__))
 foto_klasoru = os.path.join(klasor, "fotograflar")

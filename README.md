@@ -59,6 +59,7 @@ python smile_booth.py
 ```
 smile-booth/
 ├── smile_booth.py               # başlatma dosyası (bunu çalıştır)
+├── bolum0_ayarlar.py            # ayarlar: geri sayım, bekleme süreleri vb.
 ├── bolum1_haar_cascade.py       # 1. bölüm: yüz ve gülümseme algılama
 ├── bolum2_filtreler.py          # 2. bölüm: filtre fonksiyonları
 ├── bolum3_ekran_yazilari.py     # 3. bölüm: ekrana yazı yazma yardımcıları
